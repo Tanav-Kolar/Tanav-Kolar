@@ -4,7 +4,7 @@
 
 # Hi, I'm Tanav 
 
-**AI & Backend Engineer** @ Equalem 
+**AI & Backend Engineer** @ Equaleum 
 
 I build multi-agent systems, RAG pipelines and voice AI, plus the evals that prove they work.<br/>
 Currently looking for Engineering/Product roles.
